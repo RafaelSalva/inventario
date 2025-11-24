@@ -1,0 +1,9 @@
+Sem registro, você só pode gerar 50 códigos de barras por chamada.
+Com um registro gratuito, você pode gerar 150 códigos de barras por chamada. Você pode encontrar o registro no seguinte link:
+
+https://www.barcode-generator.de/Identity/Account/Register
+
+Tudo que você precisa é seu endereço de e-mail, não estamos interessados em seu nome ou em seus dados pessoais.
+
+Atenção: a nova versão 4 do nosso gerador de código de barras ainda está em fase de teste.
+Se você encontrar erros e relatá-los para nós, receberá como recompensa uma assinatura gratuita com 500 códigos de barras por chamada.
